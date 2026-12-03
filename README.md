@@ -1,5 +1,5 @@
 Результати виконання:
-E:\Коледж\Бакалавр 2 Курс\Дата бази\Project\museum>chcp 65001 && mvn clean compile exec:java
+chcp 65001 && mvn clean compile exec:java
 Active code page: 65001
 [INFO] Scanning for projects...
 [INFO]
@@ -20,31 +20,31 @@ Active code page: 65001
 [WARNING] bootstrap class path not set in conjunction with -source 8
 [INFO]
 [INFO] --- exec:3.8.0:java (default-cli) @ museum-app ---
-����. 04, 2026 12:42:18 �� org.hibernate.Version logVersion
+04, 2026 12:42:18  org.hibernate.Version logVersion
 INFO: HHH000412: Hibernate ORM core version 5.6.14.Final
-����. 04, 2026 12:42:18 �� org.hibernate.boot.jaxb.internal.stax.LocalXmlResourceResolver resolveEntity
+04, 2026 12:42:18  org.hibernate.boot.jaxb.internal.stax.LocalXmlResourceResolver resolveEntity
 WARN: HHH90000012: Recognized obsolete hibernate namespace http://hibernate.sourceforge.net/hibernate-configuration. Use namespace http://www.hibernate.org/dtd/hibernate-configuration instead.  Support for obsolete DTD/XSD namespaces may be removed at any time.
-����. 04, 2026 12:42:19 �� org.hibernate.annotations.common.reflection.java.JavaReflectionManager <clinit>
+04, 2026 12:42:19  org.hibernate.annotations.common.reflection.java.JavaReflectionManager <clinit>
 INFO: HCANN000001: Hibernate Commons Annotations {5.1.2.Final}
-����. 04, 2026 12:42:19 �� org.hibernate.engine.jdbc.connections.internal.ConnectionProviderInitiator instantiateC3p0Provider
+04, 2026 12:42:19  org.hibernate.engine.jdbc.connections.internal.ConnectionProviderInitiator instantiateC3p0Provider
 WARN: HHH000022: c3p0 properties were encountered, but the c3p0 provider class was not found on the classpath; these properties are going to be ignored.
-����. 04, 2026 12:42:19 �� org.hibernate.engine.jdbc.connections.internal.DriverManagerConnectionProviderImpl configure
+04, 2026 12:42:19  org.hibernate.engine.jdbc.connections.internal.DriverManagerConnectionProviderImpl configure
 WARN: HHH10001002: Using Hibernate built-in connection pool (not for production use!)
-����. 04, 2026 12:42:19 �� org.hibernate.engine.jdbc.connections.internal.DriverManagerConnectionProviderImpl buildCreator
+04, 2026 12:42:19  org.hibernate.engine.jdbc.connections.internal.DriverManagerConnectionProviderImpl buildCreator
 INFO: HHH10001005: using driver [org.postgresql.Driver] at URL [jdbc:postgresql://localhost:5432/bd]
-����. 04, 2026 12:42:19 �� org.hibernate.engine.jdbc.connections.internal.DriverManagerConnectionProviderImpl buildCreator
+04, 2026 12:42:19  org.hibernate.engine.jdbc.connections.internal.DriverManagerConnectionProviderImpl buildCreator
 INFO: HHH10001001: Connection properties: {password=****, user=postgres}
-����. 04, 2026 12:42:19 �� org.hibernate.engine.jdbc.connections.internal.DriverManagerConnectionProviderImpl buildCreator
+04, 2026 12:42:19  org.hibernate.engine.jdbc.connections.internal.DriverManagerConnectionProviderImpl buildCreator
 INFO: HHH10001003: Autocommit mode: false
-����. 04, 2026 12:42:19 �� org.hibernate.engine.jdbc.connections.internal.DriverManagerConnectionProviderImpl$PooledConnections <init>
+04, 2026 12:42:19  org.hibernate.engine.jdbc.connections.internal.DriverManagerConnectionProviderImpl$PooledConnections <init>
 INFO: HHH000115: Hibernate connection pool size: 20 (min=1)
-����. 04, 2026 12:42:19 �� org.hibernate.dialect.Dialect <init>
+04, 2026 12:42:19  org.hibernate.dialect.Dialect <init>
 INFO: HHH000400: Using dialect: org.hibernate.dialect.PostgreSQLDialect
 Hibernate:
 
     alter table exhibition_exhibits
        drop constraint FKb697smkggni5tu4dod8v20iwv
-����. 04, 2026 12:42:19 �� org.hibernate.resource.transaction.backend.jdbc.internal.DdlTransactionIsolatorNonJtaImpl getIsolatedConnection
+04, 2026 12:42:19  org.hibernate.resource.transaction.backend.jdbc.internal.DdlTransactionIsolatorNonJtaImpl getIsolatedConnection
 INFO: HHH10001501: Connection obtained from JdbcConnectionAccess [org.hibernate.engine.jdbc.env.internal.JdbcEnvironmentInitiator$ConnectionProviderJdbcConnectionAccess@53fb4f09] for (non-JTA) DDL execution was not in auto-commit mode; the Connection 'local transaction' will be committed and the Connection will be set into auto-commit mode.
 Hibernate:
 
@@ -74,7 +74,7 @@ Hibernate:
         full_name varchar(255) not null,
         primary key (curator_id)
     )
-����. 04, 2026 12:42:19 �� org.hibernate.resource.transaction.backend.jdbc.internal.DdlTransactionIsolatorNonJtaImpl getIsolatedConnection
+04, 2026 12:42:19  org.hibernate.resource.transaction.backend.jdbc.internal.DdlTransactionIsolatorNonJtaImpl getIsolatedConnection
 INFO: HHH10001501: Connection obtained from JdbcConnectionAccess [org.hibernate.engine.jdbc.env.internal.JdbcEnvironmentInitiator$ConnectionProviderJdbcConnectionAccess@49cade5b] for (non-JTA) DDL execution was not in auto-commit mode; the Connection 'local transaction' will be committed and the Connection will be set into auto-commit mode.
 Hibernate:
 
@@ -226,6 +226,7 @@ Hibernate:
     inner join
         exhibits exhibit3_
             on exhibition0_.exhibit_id=exhibit3_.exhibit_id
+            
 Виставка: Побут минулого | Дата: 2026-10-01 | Куратор: Павло Кравець (pavlo.kravets@example.org) | Експонат: [6102] Глечик із візерунком (Кераміка) | Вітрина: 3
 --------------------------------------------------
 Виставка: Побут минулого | Дата: 2026-10-01 | Куратор: Павло Кравець (pavlo.kravets@example.org) | Експонат: [6103] Прядка (Деревина) | Вітрина: 1
